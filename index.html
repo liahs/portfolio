@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shailen Chhetri: mobile engineer</title>
-<meta name="description" content="Shailen Chhetri is a mobile engineer (React Native, Expo, Node.js) at myBlueprint and the maker of apps and games at Sindie Labs.">
+<title>Shailen Chhetri: researcher &amp; software engineer</title>
+<meta name="description" content="Shailen Chhetri is a researcher and software engineer: robust NLP and efficient LLMs, six years of React Native apps, a mobile developer at myBlueprint and the maker of Sindie Labs.">
 <meta name="theme-color" content="#FFF8F3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,10 +17,11 @@
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Home">
       <img src="./assets/sindielabs-logo.svg" alt="" width="42" height="42">
-      <span><b>Shailen Chhetri</b><small>mobile engineer</small></span>
+      <span><b>Shailen Chhetri</b><small>researcher &amp; software engineer</small></span>
     </a>
     <nav aria-label="Main">
       <a href="#about">About</a>
+      <a href="#research">Research</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
@@ -33,18 +34,19 @@
   <section class="hero" id="top" aria-labelledby="hero-title">
     <div class="wrap">
       <div>
-        <p class="eyebrow">React Native &amp; mobile engineer</p>
-        <h1 id="hero-title">I build mobile apps, <span class="doodle">one doodle</span> at a time.</h1>
-        <p class="lede">Six years shipping React Native apps to the App Store and Google Play. Today I'm an Intermediate Mobile Developer at <strong>myBlueprint</strong>, and I run <strong>Sindie Labs</strong> on the side.</p>
+        <p class="eyebrow">Researcher &amp; software engineer</p>
+        <h1 id="hero-title">I build apps, and I test whether <span class="doodle">models really work.</span></h1>
+        <p class="lede">An M.Sc. in Data Science focused on <strong>robust NLP</strong> and <strong>efficient LLMs</strong>, on top of six years shipping React Native apps to the App Store and Google Play. Today I'm an Intermediate Mobile Developer at <strong>myBlueprint</strong>, and I run <strong>Sindie Labs</strong> on the side.</p>
         <div class="actions">
-          <a class="button" href="#projects">See my work</a>
+          <a class="button" href="#research">See my research</a>
+          <a class="button-ghost" href="#projects">See my apps</a>
           <a class="button-ghost" href="./resume.pdf">Resume (PDF)</a>
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
         <div class="mascot-card"><img src="./assets/sindielabs-logo.svg" alt="" width="260" height="260"></div>
         <span class="sticker coral" style="left:-6px;top:24px;transform:rotate(-7deg)">6 years!</span>
-        <span class="sticker teal" style="right:-4px;bottom:50px;transform:rotate(5deg)">React Native</span>
+        <span class="sticker teal" style="right:-4px;bottom:50px;transform:rotate(5deg)">robust NLP</span>
       </div>
     </div>
   </section>
@@ -53,12 +55,34 @@
     <div class="wrap">
       <p class="kicker">hello there</p>
       <h2 class="title" id="about-title">About <span class="scribble">me</span></h2>
-      <p>I'm <strong>Shailen Chhetri</strong>, a mobile developer who loves crafting elegant code and solving complex problems. With 6 years in the industry I've worked on everything from small startups to large-scale applications. I currently work as an Intermediate Mobile Developer at myBlueprint and hold an MSc in Data Science.</p>
-      <p>I aim for clean, efficient code that meets the requirements and stays maintainable and scalable. Great software should work flawlessly and be a joy to work with for developers and users alike.</p>
+      <p>I'm <strong>Shailen Chhetri</strong>, a software engineer turning researcher. With 6 years in industry I've built everything from small startup apps to large-scale products, and I currently work as an Intermediate Mobile Developer at myBlueprint. My M.Sc. in Data Science at Chandigarh University (2025&ndash;2026) pulled me towards research.</p>
+      <p>I'm most interested in <strong>robust NLP for real-world, misleading and code-mixed text</strong> (like Hinglish), scam and spam detection, <strong>efficient and low-carbon LLMs</strong>, and responsible AI. I like questions where a model looks perfect on paper and the interesting part is finding out why it isn't.</p>
+      <p>As an engineer I aim for clean, tested, reproducible code, and I bring the same habit to research: fixed seeds, automated checks and results anyone can rerun.</p>
     </div>
   </section>
 
-  <section id="experience" aria-labelledby="exp-title">
+  <section id="research" aria-labelledby="research-title">
+    <div class="wrap">
+      <p class="kicker">what I'm studying</p>
+      <h2 class="title" id="research-title"><span class="scribble">Research</span></h2>
+      <div class="cards">
+        <article class="card">
+          <h3>When Perfect Scores Mislead</h3><span class="hand when">M.Sc. major project &middot; robust NLP</span>
+          <p>An end-to-end customer-feedback analytics pipeline (data warehouse, segmentation, sentiment and topic models, statistical tests) with a robustness audit of its text models. Every trained sentiment model scored a perfect macro-F1 of 1.00 on held-out data, because a single template word decided each label; the published VADER lexicon reached only 0.47. On 22 hand-written realistic comments (sarcastic, negated, implicit and Hinglish), accuracy fell to 45&ndash;64%. The pipeline is seeded, tested (24 automated checks) and runs on public sample data.</p>
+          <ul class="tags"><li class="sky">Python</li><li class="sky">scikit-learn</li><li class="teal">NLP</li><li class="plum">statistics</li><li class="sun">robustness</li></ul>
+          <div class="actions"><a class="button small" href="https://github.com/liahs/customer-voice-intelligence" target="_blank" rel="noopener">Code &amp; findings ↗</a></div>
+        </article>
+        <article class="card">
+          <h3>Quantization vs. carbon in small LLMs</h3><span class="hand when">independent study &middot; efficient LLMs</span>
+          <p>Does compressing a small language model (Qwen-2.5-1.5B, LLaMA-3.2-1B) to 4-bit or 8-bit also save energy and carbon? Measured with CodeCarbon on a T4 GPU, with repeated runs and confidence intervals. On GSM8K, 4-bit NF4 cut memory by about 60% with no measurable accuracy loss, but ran about 36% slower and emitted 8&ndash;12% more carbon per token. I'm now testing whether integer kernels (AWQ, INT8) remove that penalty.</p>
+          <ul class="tags"><li class="sky">PyTorch</li><li class="sky">Transformers</li><li class="teal">bitsandbytes / AWQ</li><li class="sun">CodeCarbon</li></ul>
+          <div class="actions"><a class="button small" href="https://github.com/liahs/llm-quantization-carbon" target="_blank" rel="noopener">Research log ↗</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="band" aria-labelledby="exp-title">
     <div class="wrap">
       <p class="kicker">where I've worked</p>
       <h2 class="title" id="exp-title">Working <span class="scribble">experience</span></h2>
@@ -88,11 +112,12 @@
     </div>
   </section>
 
-  <section id="skills" class="band" aria-labelledby="skills-title">
+  <section id="skills" aria-labelledby="skills-title">
     <div class="wrap">
       <p class="kicker">my toolbox</p>
       <h2 class="title" id="skills-title">Skills &amp; <span class="scribble">tools</span></h2>
       <div class="skills">
+        <div class="skill"><h3>Data science &amp; ML</h3><ul class="tags"><li class="sky">Python</li><li class="sky">pandas</li><li class="sky">scikit-learn</li><li class="sky">SciPy</li><li class="teal">NLP</li><li class="plum">PyTorch</li><li class="plum">Hugging Face Transformers</li><li class="sun">CodeCarbon</li><li class="sun">Jupyter / Colab</li></ul></div>
         <div class="skill"><h3>Mobile</h3><ul class="tags"><li class="coral">React Native</li><li class="coral">Expo</li><li class="sun">Redux</li><li class="sun">Redux Thunk</li><li class="sun">Redux Persist</li><li class="teal">Reanimated</li><li class="teal">Firebase</li></ul></div>
         <div class="skill"><h3>Languages</h3><ul class="tags"><li class="sky">TypeScript</li><li class="sky">JavaScript</li><li class="sky">Python</li><li class="sky">SQL</li><li>HTML</li><li>CSS</li></ul></div>
         <div class="skill"><h3>Backend &amp; data</h3><ul class="tags"><li class="teal">Node.js</li><li class="teal">Express</li><li class="teal">REST APIs</li><li class="plum">MongoDB</li><li class="plum">PostgreSQL</li><li class="plum">MySQL</li><li class="plum">Supabase</li></ul></div>
@@ -103,7 +128,7 @@
     </div>
   </section>
 
-  <section id="projects" aria-labelledby="proj-title">
+  <section id="projects" class="band" aria-labelledby="proj-title">
     <div class="wrap">
       <p class="kicker">things I made</p>
       <h2 class="title" id="proj-title">Selected <span class="scribble">projects</span></h2>
@@ -112,17 +137,12 @@
           <h3>Sindie Labs</h3><span class="hand when">my own apps &amp; games studio</span>
           <p>I'm building <a href="https://couplay.sindielabs.dev/" target="_blank" rel="noopener">Couplay</a>, a multilingual (English/Nepali/Hindi) game-based dating app, with Expo, React Native and Supabase. I've published two apps to Google Play: <a href="https://focusdelve.sindielabs.dev/" target="_blank" rel="noopener">Focus Delve</a>, an offline-first focus app, and CyberFlap, an arcade game, both built with Godot. I handle design, development, CI/CD with GitHub Actions, and store releases end to end.</p>
           <ul class="tags"><li class="coral">Expo + Supabase</li><li class="teal">Godot 4</li><li class="sun">Google Play</li></ul>
-          <div class="actions"><a class="button small" href="https://sindielabs.dev/" target="_blank" rel="noopener">Visit sindielabs.dev ↗</a> <a class="button-ghost small" href="https://github.com/liahs/sindielabs.dev" target="_blank" rel="noopener">Sindie Labs repo ↗</a></div>
+          <div class="actions"><a class="button small" href="https://sindielabs.dev/" target="_blank" rel="noopener">Visit sindielabs.dev ↗</a></div>
         </article>
         <article class="card">
           <h3>FairGame</h3><span class="hand when">online betting platform</span>
           <p>A freelance project built with React.js and Material-UI: a modern, user-friendly <a href="https://fairgame.vercel.app/matches" target="_blank" rel="noopener">betting website</a> with a mobile-friendly design, an admin panel for master users and an intuitive betting interface.</p>
           <ul class="tags"><li class="sky">React.js</li><li class="plum">Material-UI</li></ul>
-        </article>
-        <article class="card">
-          <h3>Glisten Astrology</h3><span class="hand when">astrology chat platform</span>
-          <p>A freelance astrology consultation platform built with React.js and Material-UI, with an admin panel for master users, a mobile-friendly design and Stripe payments. Explore it <a href="https://www.glistenastrology.com/" target="_blank" rel="noopener">here</a>.</p>
-          <ul class="tags"><li class="sky">React.js</li><li class="plum">Material-UI</li><li class="coral">Stripe</li></ul>
         </article>
         <article class="card">
           <h3>Spam Detection Web App</h3><span class="hand when">text classifier</span>
@@ -134,7 +154,7 @@
     </div>
   </section>
 
-  <section id="education" class="band" aria-labelledby="edu-title">
+  <section id="education" aria-labelledby="edu-title">
     <div class="wrap">
       <p class="kicker">school days</p>
       <h2 class="title" id="edu-title"><span class="scribble">Education</span></h2>
@@ -146,16 +166,16 @@
     </div>
   </section>
 
-  <section id="contact" aria-labelledby="contact-title">
+  <section id="contact" class="band" aria-labelledby="contact-title">
     <div class="wrap">
       <p class="kicker">let's talk</p>
       <h2 class="title" id="contact-title">Say <span class="scribble">hello</span></h2>
-      <p class="sub">If you'd like to work together or have any questions, reach out.</p>
+      <p class="sub">If you'd like to talk about research, a project or working together, reach out.</p>
       <ul class="contact-list">
         <li>Email: <a href="mailto:liahschhetri2@gmail.com">liahschhetri2@gmail.com</a></li>
         <li>LinkedIn: <a href="https://www.linkedin.com/in/liahs/" target="_blank" rel="noopener">linkedin.com/in/liahs</a></li>
         <li>GitHub: <a href="https://github.com/liahs" target="_blank" rel="noopener">github.com/liahs</a></li>
-        <li>Sindie Labs code: <a href="https://github.com/liahs/sindielabs.dev" target="_blank" rel="noopener">github.com/liahs/sindielabs.dev</a></li>
+        <li>Sindie Labs: <a href="https://sindielabs.dev/" target="_blank" rel="noopener">https://sindielabs.dev</a></li>
       </ul>
       <div class="socials">
         <a class="button" href="mailto:liahschhetri2@gmail.com">Email me</a>
