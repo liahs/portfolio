@@ -5,19 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Shailen Chhetri: researcher &amp; software engineer</title>
 <meta name="description" content="Shailen Chhetri is a researcher and software engineer: robust NLP and efficient LLMs, six years of React Native apps, a mobile developer at myBlueprint and the maker of Sindie Labs.">
-<meta name="theme-color" content="#FFF8F3">
+<meta name="theme-color" content="#eef3f2">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://liahs.github.io/portfolio/">
+<meta property="og:title" content="Shailen Chhetri: researcher &amp; software engineer">
+<meta property="og:description" content="Robust NLP and efficient LLMs, on top of six years shipping mobile apps.">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Caveat:wght@700&amp;family=DM+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./styles/doodle.css">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles/glass.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
-  <div class="wrap">
-    <a class="brand" href="#top" aria-label="Home">
-      <img src="./assets/sindielabs-logo.svg" alt="" width="42" height="42">
-      <span><b>Shailen Chhetri</b><small>researcher &amp; software engineer</small></span>
+  <div class="wrap top-row">
+    <a class="brand" href="#top" aria-label="Shailen Chhetri, back to top">
+      <span class="monogram" aria-hidden="true">SC</span>
+      <span class="brand-text"><b>Shailen Chhetri</b><small>researcher &amp; software engineer</small></span>
     </a>
     <nav aria-label="Main">
       <a href="#about">About</a>
@@ -26,166 +32,260 @@
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
       <a href="#education">Education</a>
-      <a class="pill" href="#contact">Say hi</a>
+      <a class="nav-cta" href="#contact">Contact</a>
     </nav>
   </div>
 </header>
+
 <main id="main">
   <section class="hero" id="top" aria-labelledby="hero-title">
-    <div class="wrap">
-      <div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy reveal">
         <p class="eyebrow">Researcher &amp; software engineer</p>
-        <h1 id="hero-title">I build apps, and I test whether <span class="doodle">models really work.</span></h1>
+        <h1 id="hero-title">I build apps, and I test whether models <em>really work.</em></h1>
         <p class="lede">An M.Sc. in Data Science focused on <strong>robust NLP</strong> and <strong>efficient LLMs</strong>, on top of six years shipping React Native apps to the App Store and Google Play. Today I'm an Intermediate Mobile Developer at <strong>myBlueprint</strong>, and I run <strong>Sindie Labs</strong> on the side.</p>
         <div class="actions">
           <a class="button" href="#research">See my research</a>
-          <a class="button-ghost" href="#projects">See my apps</a>
-          <a class="button-ghost" href="./resume.pdf">Resume (PDF)</a>
+          <a class="button-glass" href="./resume.pdf">Resume (PDF)</a>
+          <a class="text-link" href="#projects">My apps <span aria-hidden="true">→</span></a>
         </div>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="mascot-card"><img src="./assets/sindielabs-logo.svg" alt="" width="260" height="260"></div>
-        <span class="sticker coral" style="left:-6px;top:24px;transform:rotate(-7deg)">6 years!</span>
-        <span class="sticker teal" style="right:-4px;bottom:50px;transform:rotate(5deg)">robust NLP</span>
-      </div>
+      <aside class="glance glass reveal" aria-label="At a glance">
+        <p class="glance-head"><span class="dot" aria-hidden="true"></span>At a glance</p>
+        <dl>
+          <div><dt>Now</dt><dd>Intermediate Mobile Developer, myBlueprint</dd></div>
+          <div><dt>Study</dt><dd>M.Sc. Data Science, Chandigarh University</dd></div>
+          <div><dt>Research</dt><dd>Robust NLP &middot; efficient LLMs</dd></div>
+          <div><dt>Shipped</dt><dd>10+ apps on the App Store and Google Play</dd></div>
+          <div><dt>Industry</dt><dd>6 years, since 2020</dd></div>
+        </dl>
+      </aside>
     </div>
   </section>
 
-  <section id="about" class="band about" aria-labelledby="about-title">
-    <div class="wrap">
-      <p class="kicker">hello there</p>
-      <h2 class="title" id="about-title">About <span class="scribble">me</span></h2>
-      <p>I'm <strong>Shailen Chhetri</strong>, a software engineer turning researcher. With 6 years in industry I've built everything from small startup apps to large-scale products, and I currently work as an Intermediate Mobile Developer at myBlueprint. My M.Sc. in Data Science at Chandigarh University (2025&ndash;2026) pulled me towards research.</p>
-      <p>I'm most interested in <strong>robust NLP for real-world, misleading and code-mixed text</strong> (like Hinglish), scam and spam detection, <strong>efficient and low-carbon LLMs</strong>, and responsible AI. I like questions where a model looks perfect on paper and the interesting part is finding out why it isn't.</p>
-      <p>As an engineer I aim for clean, tested, reproducible code, and I bring the same habit to research: fixed seeds, automated checks and results anyone can rerun.</p>
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap split">
+      <div class="section-head reveal">
+        <p class="kicker">About</p>
+        <h2 id="about-title">A software engineer turning researcher</h2>
+      </div>
+      <div class="prose reveal">
+        <p>I'm <strong>Shailen Chhetri</strong>. With 6 years in industry I've built everything from small startup apps to large-scale products, and I currently work as an Intermediate Mobile Developer at myBlueprint. My M.Sc. in Data Science at Chandigarh University (2025&ndash;2026) pulled me towards research.</p>
+        <p>I'm most interested in <strong>robust NLP for real-world, misleading and code-mixed text</strong> (like Hinglish), scam and spam detection, <strong>efficient and low-carbon LLMs</strong>, and responsible AI. I like questions where a model looks perfect on paper and the interesting part is finding out why it isn't.</p>
+        <p>As an engineer I aim for clean, tested, reproducible code, and I bring the same habit to research: fixed seeds, automated checks and results anyone can rerun.</p>
+      </div>
     </div>
   </section>
 
   <section id="research" aria-labelledby="research-title">
     <div class="wrap">
-      <p class="kicker">what I'm studying</p>
-      <h2 class="title" id="research-title"><span class="scribble">Research</span></h2>
-      <div class="cards">
-        <article class="card">
-          <h3>When Perfect Scores Mislead</h3><span class="hand when">M.Sc. major project &middot; robust NLP</span>
-          <p>An end-to-end customer-feedback analytics pipeline (data warehouse, segmentation, sentiment and topic models, statistical tests) with a robustness audit of its text models. Every trained sentiment model scored a perfect macro-F1 of 1.00 on held-out data, because a single template word decided each label; the published VADER lexicon reached only 0.47. On 22 hand-written realistic comments (sarcastic, negated, implicit and Hinglish), accuracy fell to 45&ndash;64%. The pipeline is seeded, tested (24 automated checks) and runs on public sample data.</p>
-          <ul class="tags"><li class="sky">Python</li><li class="sky">scikit-learn</li><li class="teal">NLP</li><li class="plum">statistics</li><li class="sun">robustness</li></ul>
-          <div class="actions"><a class="button small" href="https://github.com/liahs/customer-voice-intelligence" target="_blank" rel="noopener">Code &amp; findings ↗</a></div>
+      <div class="section-head reveal">
+        <p class="kicker">Research</p>
+        <h2 id="research-title">What I'm studying</h2>
+      </div>
+      <div class="research-grid">
+        <article class="card glass spot reveal">
+          <p class="meta">M.Sc. major project &middot; robust NLP</p>
+          <h3>When Perfect Scores Mislead</h3>
+          <p>An end-to-end customer-feedback analytics pipeline (data warehouse, segmentation, sentiment and topic models, statistical tests) with a robustness audit of its text models. A single template word decided each sentiment label, so held-out scores were perfect and meaningless. The pipeline is seeded, has 24 automated checks and runs on public sample data.</p>
+          <dl class="stats">
+            <div><dt>1.00</dt><dd>held-out macro-F1, every trained model</dd></div>
+            <div><dt>0.47</dt><dd>macro-F1 of the published VADER lexicon</dd></div>
+            <div><dt>45&ndash;64%</dt><dd>accuracy on 22 realistic comments</dd></div>
+          </dl>
+          <ul class="tags"><li>Python</li><li>scikit-learn</li><li>NLP</li><li>statistics</li><li>robustness</li></ul>
+          <a class="card-link" href="https://github.com/liahs/customer-voice-intelligence" target="_blank" rel="noopener">Code &amp; findings <span aria-hidden="true">↗</span></a>
         </article>
-        <article class="card">
-          <h3>Quantization vs. carbon in small LLMs</h3><span class="hand when">independent study &middot; efficient LLMs</span>
-          <p>Does compressing a small language model (Qwen-2.5-1.5B, LLaMA-3.2-1B) to 4-bit or 8-bit also save energy and carbon? Measured with CodeCarbon on a T4 GPU, with repeated runs and confidence intervals. On GSM8K, 4-bit NF4 cut memory by about 60% with no measurable accuracy loss, but ran about 36% slower and emitted 8&ndash;12% more carbon per token. I'm now testing whether integer kernels (AWQ, INT8) remove that penalty.</p>
-          <ul class="tags"><li class="sky">PyTorch</li><li class="sky">Transformers</li><li class="teal">bitsandbytes / AWQ</li><li class="sun">CodeCarbon</li></ul>
-          <div class="actions"><a class="button small" href="https://github.com/liahs/llm-quantization-carbon" target="_blank" rel="noopener">Research log ↗</a></div>
+        <article class="card glass spot reveal">
+          <p class="meta">Independent study &middot; efficient LLMs</p>
+          <h3>Quantization vs. carbon in small LLMs</h3>
+          <p>Does compressing a small language model (Qwen-2.5-1.5B, LLaMA-3.2-1B) to 4-bit or 8-bit also save energy and carbon? Measured with CodeCarbon on a T4 GPU, with repeated runs and confidence intervals. On GSM8K, 4-bit NF4 showed no measurable accuracy loss but cost more carbon. I'm now testing whether integer kernels (AWQ, INT8) remove that penalty.</p>
+          <dl class="stats">
+            <div><dt>&minus;57&ndash;61%</dt><dd>peak GPU memory with 4-bit NF4</dd></div>
+            <div><dt>&minus;36%</dt><dd>generation speed on a T4</dd></div>
+            <div><dt>+9&ndash;12%</dt><dd>CO&#8322; per generated token</dd></div>
+          </dl>
+          <ul class="tags"><li>PyTorch</li><li>Transformers</li><li>bitsandbytes / AWQ</li><li>CodeCarbon</li></ul>
+          <a class="card-link" href="https://github.com/liahs/llm-quantization-carbon" target="_blank" rel="noopener">Research log <span aria-hidden="true">↗</span></a>
         </article>
       </div>
     </div>
   </section>
 
-  <section id="experience" class="band" aria-labelledby="exp-title">
+  <section id="experience" aria-labelledby="exp-title">
     <div class="wrap">
-      <p class="kicker">where I've worked</p>
-      <h2 class="title" id="exp-title">Working <span class="scribble">experience</span></h2>
-      <div class="cards">
-        <article class="card">
-          <h3>Intermediate Mobile Developer, myBlueprint</h3><span class="when">Jan 2024 - present</span>
-          <ul class="bul">
-            <li>Build new features for the mobile app and own releases and deployment to the App Store and Google Play.</li>
-            <li>Keep the app's average crash-free rate at 99% or higher by monitoring crashes and fixing issues quickly.</li>
-            <li>Profile and optimize app performance and responsiveness, and work with designers and product managers to ship improvements.</li>
-            <li>Built the app's first shared component for web and mobile, cutting the duplicate React and React Native implementation work by 80%.</li>
-            <li>Raised automated test coverage for the mobile app's edge cases from 40% to 85%.</li>
-          </ul>
-        </article>
-        <article class="card">
-          <h3>React Native &amp; Node.js Developer, Sachtech Solution</h3><span class="when">Sep 2020 - Jan 2024 (Python intern Jan - Jun 2020)</span>
-          <ul class="bul">
-            <li>Developed and maintained cross-platform React Native apps, and published 10+ apps to the Apple App Store and Google Play.</li>
-            <li>Managed state with Redux, Redux Thunk and Redux Persist; integrated Stripe and PayPal payments, Agora real-time calling, Google Maps and Firebase.</li>
-            <li>Built REST APIs with Node.js, Express, MongoDB and MySQL.</li>
-            <li>Collaborated with product managers, designers, data scientists and backend developers across teams.</li>
-            <li>Architected complex systems, optimized performance, and mentored junior developers.</li>
-            <li>Started as a Python intern (built a flat-renting web app in Django), then grew from Associate React Native Developer to React Native and Node.js Developer.</li>
-          </ul>
-        </article>
+      <div class="section-head reveal">
+        <p class="kicker">Experience</p>
+        <h2 id="exp-title">Where I've worked</h2>
       </div>
+      <ol class="timeline">
+        <li class="reveal">
+          <p class="when">Jan 2024 &ndash; present</p>
+          <article class="card glass">
+            <h3>Intermediate Mobile Developer</h3>
+            <p class="org">myBlueprint</p>
+            <ul class="bul">
+              <li>Build new features for the mobile app and own releases and deployment to the App Store and Google Play.</li>
+              <li>Keep the app's average crash-free rate at 99% or higher by monitoring crashes and fixing issues quickly.</li>
+              <li>Profile and optimize app performance and responsiveness, and work with designers and product managers to ship improvements.</li>
+              <li>Built the app's first shared component for web and mobile, cutting the duplicate React and React Native implementation work by 80%.</li>
+              <li>Raised automated test coverage for the mobile app's edge cases from 40% to 85%.</li>
+            </ul>
+          </article>
+        </li>
+        <li class="reveal">
+          <p class="when">Sep 2020 &ndash; Jan 2024<span>Python intern Jan &ndash; Jun 2020</span></p>
+          <article class="card glass">
+            <h3>React Native &amp; Node.js Developer</h3>
+            <p class="org">Sachtech Solution</p>
+            <ul class="bul">
+              <li>Developed and maintained cross-platform React Native apps, and published 10+ apps to the Apple App Store and Google Play.</li>
+              <li>Managed state with Redux, Redux Thunk and Redux Persist; integrated Stripe and PayPal payments, Agora real-time calling, Google Maps and Firebase.</li>
+              <li>Built REST APIs with Node.js, Express, MongoDB and MySQL.</li>
+              <li>Collaborated with product managers, designers, data scientists and backend developers across teams.</li>
+              <li>Architected complex systems, optimized performance, and mentored junior developers.</li>
+              <li>Started as a Python intern (built a flat-renting web app in Django), then grew from Associate React Native Developer to React Native and Node.js Developer.</li>
+            </ul>
+          </article>
+        </li>
+      </ol>
     </div>
   </section>
 
   <section id="skills" aria-labelledby="skills-title">
     <div class="wrap">
-      <p class="kicker">my toolbox</p>
-      <h2 class="title" id="skills-title">Skills &amp; <span class="scribble">tools</span></h2>
-      <div class="skills">
-        <div class="skill"><h3>Data science &amp; ML</h3><ul class="tags"><li class="sky">Python</li><li class="sky">pandas</li><li class="sky">scikit-learn</li><li class="sky">SciPy</li><li class="teal">NLP</li><li class="plum">PyTorch</li><li class="plum">Hugging Face Transformers</li><li class="sun">CodeCarbon</li><li class="sun">Jupyter / Colab</li></ul></div>
-        <div class="skill"><h3>Mobile</h3><ul class="tags"><li class="coral">React Native</li><li class="coral">Expo</li><li class="sun">Redux</li><li class="sun">Redux Thunk</li><li class="sun">Redux Persist</li><li class="teal">Reanimated</li><li class="teal">Firebase</li></ul></div>
-        <div class="skill"><h3>Languages</h3><ul class="tags"><li class="sky">TypeScript</li><li class="sky">JavaScript</li><li class="sky">Python</li><li class="sky">SQL</li><li>HTML</li><li>CSS</li></ul></div>
-        <div class="skill"><h3>Backend &amp; data</h3><ul class="tags"><li class="teal">Node.js</li><li class="teal">Express</li><li class="teal">REST APIs</li><li class="plum">MongoDB</li><li class="plum">PostgreSQL</li><li class="plum">MySQL</li><li class="plum">Supabase</li></ul></div>
-        <div class="skill"><h3>Testing &amp; DevOps</h3><ul class="tags"><li class="sun">Jest</li><li class="sun">Git</li><li class="sun">GitHub Actions</li><li class="sun">Jenkins</li><li class="sun">Docker</li><li class="sun">AWS S3 / EC2</li></ul></div>
-        <div class="skill"><h3>Integrations</h3><ul class="tags"><li class="coral">Stripe</li><li class="coral">PayPal</li><li class="coral">Agora calling</li><li class="coral">Google Maps</li></ul></div>
-        <div class="skill"><h3>Practices</h3><ul class="tags"><li>Agile / Scrum</li><li>Code review</li><li>CI/CD</li><li>Mentoring</li></ul></div>
+      <div class="section-head reveal">
+        <p class="kicker">Skills</p>
+        <h2 id="skills-title">Tools I work with</h2>
+      </div>
+      <div class="skills glass reveal">
+        <div class="skill-row"><h3>Data science &amp; ML</h3><ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>SciPy</li><li>NLP</li><li>PyTorch</li><li>Hugging Face Transformers</li><li>CodeCarbon</li><li>Jupyter / Colab</li></ul></div>
+        <div class="skill-row"><h3>Mobile</h3><ul class="tags"><li>React Native</li><li>Expo</li><li>Redux</li><li>Redux Thunk</li><li>Redux Persist</li><li>Reanimated</li><li>Firebase</li></ul></div>
+        <div class="skill-row"><h3>Languages</h3><ul class="tags"><li>TypeScript</li><li>JavaScript</li><li>Python</li><li>SQL</li><li>HTML</li><li>CSS</li></ul></div>
+        <div class="skill-row"><h3>Backend &amp; data</h3><ul class="tags"><li>Node.js</li><li>Express</li><li>REST APIs</li><li>MongoDB</li><li>PostgreSQL</li><li>MySQL</li><li>Supabase</li></ul></div>
+        <div class="skill-row"><h3>Testing &amp; DevOps</h3><ul class="tags"><li>Jest</li><li>Git</li><li>GitHub Actions</li><li>Jenkins</li><li>Docker</li><li>AWS S3 / EC2</li></ul></div>
+        <div class="skill-row"><h3>Integrations</h3><ul class="tags"><li>Stripe</li><li>PayPal</li><li>Agora calling</li><li>Google Maps</li></ul></div>
+        <div class="skill-row"><h3>Practices</h3><ul class="tags"><li>Agile / Scrum</li><li>Code review</li><li>CI/CD</li><li>Mentoring</li></ul></div>
       </div>
     </div>
   </section>
 
-  <section id="projects" class="band" aria-labelledby="proj-title">
+  <section id="projects" aria-labelledby="proj-title">
     <div class="wrap">
-      <p class="kicker">things I made</p>
-      <h2 class="title" id="proj-title">Selected <span class="scribble">projects</span></h2>
-      <div class="cards">
-        <article class="card">
-          <h3>Sindie Labs</h3><span class="hand when">my own apps &amp; games studio</span>
+      <div class="section-head reveal">
+        <p class="kicker">Projects</p>
+        <h2 id="proj-title">Things I've built</h2>
+      </div>
+      <div class="project-grid">
+        <article class="card glass spot feature reveal">
+          <div class="feature-head">
+            <img src="./assets/sindielabs-logo.svg" alt="Sindie Labs logo" width="56" height="56">
+            <div><p class="meta">My own apps &amp; games studio</p><h3>Sindie Labs</h3></div>
+          </div>
           <p>I'm building <a href="https://couplay.sindielabs.dev/" target="_blank" rel="noopener">Couplay</a>, a multilingual (English/Nepali/Hindi) game-based dating app, with Expo, React Native and Supabase. I've published two apps to Google Play: <a href="https://focusdelve.sindielabs.dev/" target="_blank" rel="noopener">Focus Delve</a>, an offline-first focus app, and CyberFlap, an arcade game, both built with Godot. I handle design, development, CI/CD with GitHub Actions, and store releases end to end.</p>
-          <ul class="tags"><li class="coral">Expo + Supabase</li><li class="teal">Godot 4</li><li class="sun">Google Play</li></ul>
-          <div class="actions"><a class="button small" href="https://sindielabs.dev/" target="_blank" rel="noopener">Visit sindielabs.dev ↗</a></div>
+          <ul class="tags"><li>Expo + Supabase</li><li>Godot 4</li><li>Google Play</li></ul>
+          <a class="card-link" href="https://sindielabs.dev/" target="_blank" rel="noopener">Visit sindielabs.dev <span aria-hidden="true">↗</span></a>
         </article>
-        <article class="card">
-          <h3>FairGame</h3><span class="hand when">online betting platform</span>
-          <p>A freelance project built with React.js and Material-UI: a modern, user-friendly <a href="https://fairgame.vercel.app/matches" target="_blank" rel="noopener">betting website</a> with a mobile-friendly design, an admin panel for master users and an intuitive betting interface.</p>
-          <ul class="tags"><li class="sky">React.js</li><li class="plum">Material-UI</li></ul>
+        <article class="card glass spot reveal">
+          <p class="meta">Freelance &middot; online betting platform</p>
+          <h3>FairGame</h3>
+          <p>A modern, user-friendly betting website built with React.js and Material-UI, with a mobile-friendly design, an admin panel for master users and an intuitive betting interface.</p>
+          <ul class="tags"><li>React.js</li><li>Material-UI</li></ul>
+          <a class="card-link" href="https://fairgame.vercel.app/matches" target="_blank" rel="noopener">Live site <span aria-hidden="true">↗</span></a>
         </article>
-        <article class="card">
-          <h3>Spam Detection Web App</h3><span class="hand when">text classifier</span>
-          <p>A web tool that classifies text as spam or not spam, built with Express.js and a natural language processing library. See the code <a href="https://github.com/liahs/spam" target="_blank" rel="noopener">on GitHub</a>.</p>
-          <ul class="tags"><li class="teal">Node.js</li><li class="teal">Express</li><li class="sun">NLP</li></ul>
+        <article class="card glass spot reveal">
+          <p class="meta">Text classifier</p>
+          <h3>Spam Detection Web App</h3>
+          <p>A web tool that classifies text as spam or not spam, built with Express.js and a natural language processing library.</p>
+          <ul class="tags"><li>Node.js</li><li>Express</li><li>NLP</li></ul>
+          <a class="card-link" href="https://github.com/liahs/spam" target="_blank" rel="noopener">Code on GitHub <span aria-hidden="true">↗</span></a>
         </article>
       </div>
-      <p class="sub" style="margin-top:28px">During my time at Sachtech I published more than 10 React Native apps on the Google Play Store and Apple App Store.</p>
+      <p class="note reveal">During my time at Sachtech I published more than 10 React Native apps on the Google Play Store and Apple App Store.</p>
     </div>
   </section>
 
   <section id="education" aria-labelledby="edu-title">
     <div class="wrap">
-      <p class="kicker">school days</p>
-      <h2 class="title" id="edu-title"><span class="scribble">Education</span></h2>
-      <div class="edu">
-        <div class="card"><h3>MSc in Data Science</h3><span class="when">2025 - 2026</span><p>Chandigarh University</p></div>
-        <div class="card"><h3>B.Tech, Computer Science Engineering</h3><span class="when">2016 - 2020</span><p>SBBS University</p></div>
-        <div class="card"><h3>High School +2</h3><span class="when">2016</span><p>Tilotama Higher Secondary School</p></div>
+      <div class="section-head reveal">
+        <p class="kicker">Education</p>
+        <h2 id="edu-title">Degrees</h2>
       </div>
+      <ol class="edu glass reveal">
+        <li><div><h3>M.Sc. in Data Science</h3><p>Chandigarh University</p></div><span class="when">2025 &ndash; 2026</span></li>
+        <li><div><h3>B.Tech, Computer Science Engineering</h3><p>SBBS University</p></div><span class="when">2016 &ndash; 2020</span></li>
+        <li><div><h3>High School +2</h3><p>Tilotama Higher Secondary School</p></div><span class="when">2016</span></li>
+      </ol>
     </div>
   </section>
 
-  <section id="contact" class="band" aria-labelledby="contact-title">
+  <section id="contact" aria-labelledby="contact-title">
     <div class="wrap">
-      <p class="kicker">let's talk</p>
-      <h2 class="title" id="contact-title">Say <span class="scribble">hello</span></h2>
-      <p class="sub">If you'd like to talk about research, a project or working together, reach out.</p>
-      <ul class="contact-list">
-        <li>Email: <a href="mailto:liahschhetri2@gmail.com">liahschhetri2@gmail.com</a></li>
-        <li>LinkedIn: <a href="https://www.linkedin.com/in/liahs/" target="_blank" rel="noopener">linkedin.com/in/liahs</a></li>
-        <li>GitHub: <a href="https://github.com/liahs" target="_blank" rel="noopener">github.com/liahs</a></li>
-        <li>Sindie Labs: <a href="https://sindielabs.dev/" target="_blank" rel="noopener">https://sindielabs.dev</a></li>
-      </ul>
-      <div class="socials">
-        <a class="button" href="mailto:liahschhetri2@gmail.com">Email me</a>
-        <a class="button-ghost" href="https://sindielabs.dev/" target="_blank" rel="noopener">sindielabs.dev ↗</a>
-        <a class="button-ghost" href="https://www.instagram.com/sindielabs/" target="_blank" rel="noopener">Instagram</a>
-        <a class="button-ghost" href="https://www.youtube.com/@sindielabs" target="_blank" rel="noopener">YouTube</a>
+      <div class="contact glass reveal">
+        <div>
+          <p class="kicker">Contact</p>
+          <h2 id="contact-title">Get in touch</h2>
+          <p class="sub">If you'd like to talk about research, a project or working together, reach out.</p>
+          <div class="actions">
+            <a class="button" href="mailto:liahschhetri2@gmail.com">Email me</a>
+            <a class="button-glass" href="./resume.pdf">Resume (PDF)</a>
+          </div>
+        </div>
+        <ul class="contact-list">
+          <li><span>Email</span><a href="mailto:liahschhetri2@gmail.com">liahschhetri2@gmail.com</a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/liahs/" target="_blank" rel="noopener">linkedin.com/in/liahs</a></li>
+          <li><span>GitHub</span><a href="https://github.com/liahs" target="_blank" rel="noopener">github.com/liahs</a></li>
+          <li><span>Sindie Labs</span><a href="https://sindielabs.dev/" target="_blank" rel="noopener">https://sindielabs.dev</a></li>
+          <li><span>Instagram</span><a href="https://www.instagram.com/sindielabs/" target="_blank" rel="noopener">@sindielabs</a></li>
+          <li><span>YouTube</span><a href="https://www.youtube.com/@sindielabs" target="_blank" rel="noopener">@sindielabs</a></li>
+        </ul>
       </div>
     </div>
   </section>
 </main>
-<footer><p class="hand">made with coffee &amp; doodles</p><p>&copy; 2026 Shailen Chhetri. All rights reserved.</p></footer>
+
+<footer>
+  <div class="wrap foot-row">
+    <p>&copy; 2026 Shailen Chhetri</p>
+    <p><a href="https://github.com/liahs/portfolio" target="_blank" rel="noopener">Source on GitHub</a></p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  // Reveal sections as they scroll into view
+  const items = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+    }, { rootMargin: "0px 0px -8% 0px" });
+    items.forEach((el) => io.observe(el));
+  } else {
+    items.forEach((el) => el.classList.add("in"));
+  }
+
+  // Highlight the nav link of the section in view
+  const links = new Map([...document.querySelectorAll(".top nav a")].map((a) => [a.hash.slice(1), a]));
+  if ("IntersectionObserver" in window) {
+    const spy = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (!e.isIntersecting) continue;
+        links.forEach((a) => a.removeAttribute("aria-current"));
+        links.get(e.target.id)?.setAttribute("aria-current", "true");
+      }
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    links.forEach((_, id) => { const s = document.getElementById(id); if (s) spy.observe(s); });
+  }
+
+  // Spotlight border that follows the cursor on cards
+  document.querySelectorAll(".spot").forEach((card) => {
+    card.addEventListener("pointermove", (ev) => {
+      const r = card.getBoundingClientRect();
+      card.style.setProperty("--mx", `${ev.clientX - r.left}px`);
+      card.style.setProperty("--my", `${ev.clientY - r.top}px`);
+    });
+  });
+})();
+</script>
 </body>
 </html>
